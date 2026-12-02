@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "物联网平台服务招投标商机雷达"
+display_name_en: "IoT Platform Service Procurement Radar"
+short_description: "查询物联网平台建设、设备接入、数据处理、集成及运维服务商机"
+description: "查询物联网平台建设与服务招采线索，按设备接入管理、数据处理或平台交付证据区分直接命中、待核验候选与纯硬件、网络专网、视频监控、SCADA、云资源及泛软件开发噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $iot-platform-service-procurement-radar 查询物联网平台服务商机，并保留设备接入、协议、数据处理、接口集成、部署和验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天物联网平台建设和技术服务项目，先看第1页。"
+  - "查江苏物联网设备接入、数据采集、规则告警和平台集成商机。"
+  - "分析近6个月物联网平台服务中标线索，说明样本和金额口径。"
+examples_en:
+  - "Find nationwide IoT platform construction and service opportunities from the past 30 days, starting with page one."
+  - "Find IoT device access, data collection, rule alarm and platform integration opportunities in Jiangsu."
+  - "Analyze six months of IoT platform service awards and state the sample and amount basis."
+interface:
+  display_name: "物联网平台服务招投标商机雷达"
+  short_description: "查询物联网平台建设、设备接入、数据处理、集成及运维服务商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $iot-platform-service-procurement-radar 查询物联网平台服务商机。"
